@@ -1,7 +1,7 @@
 # EcoScan
 
 [![Open in Codeanywhere](https://img.shields.io/badge/OS-Android-green)](https://www.android.com/)[![Open in Codeanywhere](https://img.shields.io/badge/language-Kotlin-orange)](https://kotlinlang.org/)
-### EcoScan: Assistant for Recyclable Residual Management
+### EcoScan: Smart Assistant for Recyclable Waste Management
 
 EcoScan is an Android application designed to assist users with the management and recycling of waste in Bogotá, Colombia. The app combines practical recycling logistics—such as material identification, market pricing, and local drop-off locations—with interactive educational tools. Within its main features, EcoScan includes a deep-learning model that allows the users to identify up to 14 different type of materials by means of the mobile phone camera. This feature is especially useful for determining the type of plastic (e.g. PET, HDPE, PVC, PP, etc) and their correct recycling process, which are no commonly known by current people.
 
