@@ -14,7 +14,7 @@ EcoScan is an Android application designed to assist users with the management a
 * **A Deep-Learning model for material recognizing:** An embedded deep-learning model for waste recognizing by means of the mobile phone camera.
 
 # EcoScan Manual
-A detailed manual can be found here: [EcoScan_Manual.pdf](https://github.com/user-attachments/files/25217295/PedalGuard_Manual.pdf)
+A detailed manual can be found here: [EcoScan_Manual.pdf](https://github.com/daalmart/EcoScan/blob/main/EcoScan_Manual.pdf)
 # EcoScan Install process 
 
 **1. First, download the file EcoScan.apk to your Android device from the following link:**  
