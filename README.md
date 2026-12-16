@@ -1,8 +1,7 @@
 # DeepTrash
 
 [![Open in Codeanywhere](https://img.shields.io/badge/OS-Android-green)](https://www.android.com/)[![Open in Codeanywhere](https://img.shields.io/badge/language-Kotlin-orange)](https://kotlinlang.org/)
-### <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/8858e2f7-9dc1-497e-9364-288ca9e2eb87" />
-DeepTrash: Assistant for Recyclable Residual Management
+### DeepTrash: Assistant for Recyclable Residual Management
 
 DeepTrash is an Android application designed to assist users with the management and recycling of waste in Bogotá, Colombia. The app combines practical recycling logistics—such as material identification, market pricing, and local drop-off locations—with interactive educational tools. Within its main features, DeepTrash includes a deep-learning model that allows the users to identify the type of material by means of the mobile phone camera. This feature is especially useful for determining the type of plastic (e.g. PET, HDPE, PVC, PP, etc) and their correct recycling process, which are no commonly known by current people.
 
