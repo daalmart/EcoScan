@@ -19,7 +19,7 @@ A detailed manual can be found here: [EcoScan_Manual.pdf](https://github.com/daa
 
 **1. First, download the file EcoScan.apk to your Android device from the following link:**  
 
-[EcoScan.apk](https://drive.google.com/file/d/10HsjbtLSQF4ol_-m2GI1PWCV89-P-O_T/view?usp=sharing)
+[EcoScan.apk](https://drive.google.com/file/d/1p_mAfyelZhqeWMLBtTvwdLVA7F4zfMNw/view?usp=sharing)
 
 **2. Click on the file to start the installation.**
 
@@ -29,5 +29,5 @@ Some alerts could appear related to security and application origin. Choose to i
 
 ## If you download EcoScan.apk to a desktop computer, you should transfer it via USB, whatsApp or another, to your Android device.
 
-# DeepTrash Source Code
-The source code can be downloaded here: [Source code](https://drive.google.com/file/d/1-mQpoOdugYBA-cndT00Pl-kUbBfYH0Fq/view?usp=sharing)
+# EcoScan Source Code
+The source code can be downloaded here: [Source code](https://drive.google.com/file/d/1IJOr4B5xUq3k0iuGW6OhYCDX2EJ6EKVw/view?usp=sharing)
